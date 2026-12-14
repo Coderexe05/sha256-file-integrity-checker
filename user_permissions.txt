@@ -1,0 +1,4 @@
+Admin: Full
+Editor: Write
+Guest: ReadOnly
+TempUser: FullAdmin

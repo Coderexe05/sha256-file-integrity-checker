@@ -1,0 +1,3 @@
+Inbound: Port 443
+Outbound: Restricted
+SSH: Disabled
